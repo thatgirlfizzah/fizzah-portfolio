@@ -1,0 +1,121 @@
+html {
+  background-color: var(--paper-cream);
+  color: var(--botanical-ink);
+  font-family: var(--font-sans);
+  scroll-behavior: auto;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.45s var(--ease-soft), color 0.35s var(--ease-soft);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--paper-cream);
+  color: var(--botanical-ink);
+  overflow-x: clip;
+  min-height: 100vh;
+  transition: background-color 0.45s var(--ease-soft), color 0.35s var(--ease-soft);
+}
+
+/* Custom cursor hiding only when active on desktop fine-pointer devices */
+@media (hover: hover) and (pointer: fine) {
+  body.has-botanical-cursor,
+  body.has-botanical-cursor a,
+  body.has-botanical-cursor button,
+  body.has-botanical-cursor [role='button'],
+  body.has-botanical-cursor [role='tab'],
+  body.has-botanical-cursor [role='dialog'] {
+    cursor: none;
+  }
+
+  body.has-botanical-cursor .native-pdf-frame,
+  body.has-botanical-cursor .native-pdf-frame iframe {
+    cursor: auto;
+  }
+}
+
+::selection {
+  background-color: var(--blush-pink);
+  color: var(--botanical-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--botanical-ink);
+  outline-offset: 3px;
+}
+
+/* Subtle archival paper texture overlay */
+.paper-grain-overlay {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+.dark .paper-grain-overlay {
+  opacity: 0.045;
+}
+
+/* Delicate linen border utility */
+.linen-frame {
+  border: 1px solid var(--hairline-ink);
+  background-color: var(--card-surface);
+  box-shadow: var(--card-shadow);
+  transition: background-color 0.35s var(--ease-soft), border-color 0.35s var(--ease-soft), box-shadow 0.35s var(--ease-soft);
+}
+
+.hairline-divider {
+  border-top: 1px solid var(--hairline-ink);
+}
+
+/* Smooth mask clip reveal */
+.botanical-mask-frame {
+  clip-path: inset(0 round 12px);
+}
+
+.arch-mask-frame {
+  border-radius: 9999px 9999px 14px 14px;
+}
+
+/* Clip-path & masked reveal utilities */
+.editorial-clip-reveal {
+  clip-path: inset(0 0 0 0);
+  transition: clip-path 0.85s var(--ease-editorial), transform 0.85s var(--ease-editorial);
+}
+
+/* Independent modal scroll container behavior (wheel, trackpad, touch without background chaining) */
+.modal-scroll-region {
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
+  scrollbar-width: thin;
+  scrollbar-color: var(--hairline-strong) transparent;
+}
+
+.modal-scroll-region::-webkit-scrollbar {
+  width: 8px;
+}
+
+.modal-scroll-region::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.modal-scroll-region::-webkit-scrollbar-thumb {
+  background-color: var(--hairline-strong);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

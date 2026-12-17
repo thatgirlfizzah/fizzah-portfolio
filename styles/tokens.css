@@ -1,0 +1,117 @@
+:root {
+  color-scheme: light;
+
+  /* Light Mode — Warm Sunlit Parchment & Richer Pastel Botanical Surfaces */
+  --paper-cream: #F1EBDD;
+  --soft-ivory: #FAF6EC;
+  --warm-parchment: #E6DDD0;
+  --warm-beige: #D4BFA2;
+  --card-surface: rgba(250, 246, 236, 0.9);
+  --elevated-surface: #FAF6EC;
+  --header-surface: rgba(241, 235, 221, 0.93);
+
+  /* Pastel Botanical & Silk Accents (Rich Pigment Balance) */
+  --blush-pink: #DDA6AA;
+  --dusty-rose: #C57E84;
+  --soft-peach: #E5B492;
+  --butter-yellow: #E5CC73;
+  --pastel-lavender: #C1ACDA;
+  --powder-blue: #9ABED0;
+  --mint-green: #A7C29B;
+  --muted-sage: #7D9672;
+  --botanical-green: #536D4A;
+
+  /* Ink & Contrast (Deep Botanical Ink + Warm Umber) */
+  --botanical-ink: #2B3024;
+  --botanical-ink-muted: #4C5241;
+  --warm-brown: #6C4D34;
+  --warm-brown-soft: #856850;
+  --error-ink: #8E2F34;
+  --hairline-ink: rgba(43, 48, 36, 0.18);
+  --hairline-strong: rgba(43, 48, 36, 0.35);
+
+  /* Tactile Surface Washes (cards, SVG nodes, demo blocks) */
+  --tint-rose: #EED9DC;
+  --tint-sky: #DAE8EF;
+  --tint-butter: #F0E5C0;
+  --tint-lavender: #E3DAEF;
+  --tint-mint: #DCEAD7;
+  --tint-peach: #EFE0D2;
+
+  /* Distinct Chapter Atmospheres (Translucent so global 3D petals remain alive) */
+  --section-about: rgba(214, 226, 206, 0.34);
+  --section-archive: rgba(232, 221, 203, 0.38);
+  --section-certifications: rgba(216, 230, 238, 0.34);
+  --section-observatory: rgba(241, 235, 221, 0.14);
+  --section-capabilities: rgba(238, 217, 220, 0.3);
+  --section-education: rgba(240, 229, 192, 0.28);
+  --section-contact: rgba(226, 211, 190, 0.38);
+
+  /* Modals & Depth */
+  --modal-backdrop: rgba(43, 48, 36, 0.46);
+  --modal-tray-bg: rgba(230, 221, 208, 0.65);
+  --card-shadow: 0 10px 28px -18px rgba(43, 48, 36, 0.22);
+
+  /* Fonts */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-soft: cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+.dark {
+  color-scheme: dark;
+
+  /* Dark Mode — Nocturnal Botanical Garden & Moonlight Archive (Preserved Baseline) */
+  --paper-cream: #131815;
+  --soft-ivory: #1C231E;
+  --warm-parchment: #242C26;
+  --warm-beige: #332E27;
+  --card-surface: rgba(28, 35, 30, 0.86);
+  --elevated-surface: #1F2721;
+  --header-surface: rgba(19, 24, 21, 0.92);
+
+  /* Nocturnal Muted Botanical Accents */
+  --blush-pink: #7B5659;
+  --dusty-rose: #B48386;
+  --soft-peach: #7D6250;
+  --butter-yellow: #9B8955;
+  --pastel-lavender: #6B5E7D;
+  --powder-blue: #526B78;
+  --mint-green: #4E634D;
+  --muted-sage: #7E9278;
+  --botanical-green: #6E8770;
+
+  /* Warm Parchment Ink & Moonlight Contrast */
+  --botanical-ink: #ECE6D8;
+  --botanical-ink-muted: #B9B2A2;
+  --warm-brown: #D8B998;
+  --warm-brown-soft: #B99D81;
+  --error-ink: #E28D90;
+  --hairline-ink: rgba(236, 230, 216, 0.14);
+  --hairline-strong: rgba(236, 230, 216, 0.3);
+
+  /* Nocturnal Botanical Washes */
+  --tint-rose: #2E2123;
+  --tint-sky: #1E2B31;
+  --tint-butter: #2D291C;
+  --tint-lavender: #272230;
+  --tint-mint: #1E2920;
+  --tint-peach: #2E251F;
+
+  /* Preserve Nocturne's seamless nocturnal canvas across chapters & modals */
+  --section-about: transparent;
+  --section-archive: transparent;
+  --section-certifications: transparent;
+  --section-observatory: transparent;
+  --section-capabilities: transparent;
+  --section-education: transparent;
+  --section-contact: transparent;
+
+  --modal-backdrop: rgba(236, 230, 216, 0.35);
+  --modal-tray-bg: rgba(36, 44, 38, 0.35);
+  --card-shadow: none;
+}
