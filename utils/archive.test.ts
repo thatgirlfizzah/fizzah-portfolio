@@ -122,7 +122,7 @@ test('portfolio data enforces CGPA 3.57 / 4.00, 2 verified certificates, real so
   const linkedin = personalProfile.links.find((l) => l.id === 'linkedin');
   const github = personalProfile.links.find((l) => l.id === 'github');
   assert.equal(linkedin?.url, 'https://www.linkedin.com/in/fizzahimtiaz/');
-  assert.equal(github?.url, 'https://github.com/Fizzah-Bilal');
+  assert.equal(github?.url, 'https://github.com/thatgirlfizzah');
 
   assert.ok(skillEntries.some((s) => s.id === 'cpp' && s.statedProficiency === 'Intermediate'));
   assert.ok(skillEntries.some((s) => s.id === 'python' && s.statedProficiency === 'Beginner'));

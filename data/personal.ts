@@ -77,8 +77,8 @@ export const personalProfile: PersonalProfile = {
     {
       id: 'github',
       label: 'GitHub',
-      subtitle: 'github.com/Fizzah-Bilal',
-      url: 'https://github.com/Fizzah-Bilal',
+      subtitle: 'github.com/thatgirlfizzah',
+      url: 'https://github.com/thatgirlfizzah',
     },
     {
       id: 'resume',

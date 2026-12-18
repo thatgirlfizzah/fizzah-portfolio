@@ -421,11 +421,24 @@ export function PdfDocumentModal() {
                 <span className="truncate">{activeDocument.subtitle}</span>
                 <span className="font-mono-meta shrink-0">Raw PDF Stream</span>
               </div>
-              <iframe
-                title={activeDocument.title}
-                src={`${resolvedUrl}#view=FitH`}
+              <object
+                data={resolvedUrl}
+                type="application/pdf"
+                aria-label={activeDocument.title}
                 className="native-pdf-frame h-full w-full flex-1 border-0 bg-white"
-              />
+              >
+                <div className="flex h-full flex-col items-center justify-center gap-3 p-6 text-center text-sm text-[var(--botanical-ink-muted)]">
+                  <p>Inline PDF preview is not supported in this browser.</p>
+                  <a
+                    href={resolvedUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-[40px] items-center gap-1.5 rounded-full bg-[var(--botanical-ink)] px-5 py-2 text-xs font-medium text-[var(--soft-ivory)]"
+                  >
+                    Open PDF in New Tab
+                  </a>
+                </div>
+              </object>
             </div>
           ) : activeDocument.kind === 'certificate' ? (
             <CertificateSpecimenSheet
