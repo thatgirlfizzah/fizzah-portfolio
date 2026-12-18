@@ -188,7 +188,7 @@ export function ArchiveSection() {
                   onClick={(e) => openProjectOverlay(project.slug, e.currentTarget)}
                   onMouseEnter={() => setCursor('project', 'Inspect')}
                   onMouseLeave={resetCursor}
-                  className="linen-frame group flex flex-col justify-between rounded-2xl p-5 text-left transition-transform duration-300 hover:-translate-y-1"
+                  className="linen-frame group flex w-full min-w-0 flex-col justify-between overflow-hidden rounded-2xl p-5 text-left transition-transform duration-300 hover:-translate-y-1"
                 >
                   <div>
                     <ProjectVisualArtwork project={project} className="mb-4" />
@@ -204,8 +204,8 @@ export function ArchiveSection() {
                     </p>
                   </div>
 
-                  <div className="mt-5 flex items-center justify-between gap-3 border-t border-[var(--hairline-ink)] pt-3 text-xs">
-                    <span className="font-mono-meta truncate text-[var(--warm-brown)]">
+                  <div className="mt-5 flex min-w-0 items-center justify-between gap-3 border-t border-[var(--hairline-ink)] pt-3 text-xs">
+                    <span className="font-mono-meta min-w-0 truncate text-[var(--warm-brown)]">
                       {project.technologies.join(' · ')}
                     </span>
                     <span className="shrink-0 whitespace-nowrap font-medium text-[var(--botanical-ink)] group-hover:underline">
